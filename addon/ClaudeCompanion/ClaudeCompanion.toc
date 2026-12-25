@@ -1,0 +1,23 @@
+## Interface: 16001, 11509, 20506, 38002, 50504, 120107
+## Title: Claude Companion
+## Notes: Raid lockouts, goals, gear to chase, auction house help and raid prep, set up for your class in Profile.lua.
+## Author: Claude Companion contributors
+## Version: 1.0.0
+## SavedVariables: ClaudeCompanionDB, ClaudeCompanionScans
+## OptionalDeps: TomTom, RXPGuides, Auctionator
+## IconTexture: Interface\AddOns\ClaudeCompanion\icon
+
+Profile.lua
+Notes.lua
+Class_Shaman.lua
+Core.lua
+Classes.lua
+Route.lua
+Goals.lua
+UI.lua
+MarketData.lua
+Ledger.lua
+ScanLog.lua
+Plan.lua
+ClockUI.lua
+Cue.lua

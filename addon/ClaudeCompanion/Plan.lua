@@ -1,0 +1,10 @@
+-- Plan.lua: an optional market plan for the day, shown by /plan and the Plan button. Empty = no Plan button.
+-- Your own buy and sell numbers belong in Profile.lua (`watch`); this file is only the written plan. To use it:
+--
+-- ClaudeCompanionNotes.desk = ClaudeCompanionNotes.desk or {}
+-- ClaudeCompanionNotes.desk.clock = {
+--   day = "2027-01-15",                       -- date the plan is for (YYYY-MM-DD); older plans are shown as old
+--   made = 1800000000, title = "Friday plan", head = "One line on top.",
+--   lines = { { k = "BUY", t = "Dreamfoil: 100 at 30s or less" }, { k = "SELL", t = "..." }, { k = "HOLD", t = "..." } },
+--   score = { title = "Yesterday", right = 3, n = 4, pnl = 25000, lines = { { k = "RIGHT", t = "SELL ..." } } },   -- optional
+-- }

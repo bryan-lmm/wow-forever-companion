@@ -1,0 +1,10 @@
+# your own data never belongs in the repository
+WTF/
+SavedVariables/
+Screenshots/
+Logs/
+WoWCombatLog*
+*.bak
+*.zip
+__pycache__/
+.DS_Store
